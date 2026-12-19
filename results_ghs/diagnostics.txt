@@ -1,0 +1,18 @@
+Wave 4, visit 1
+Households (population) N = 5046
+Enumeration areas (clusters) = 547, mean cluster size = 9.22
+Strata (zone x sector) = 12; smallest stratum = 125 households
+Variable: weekly food purchases per person (NGN), value column used: hq_10
+  mean = 1,783 | median = 1,091 | 99th pct = 10,690 | max = 134,093
+  share of households with zero purchases = 0.027
+Intra-cluster correlation rho = 0.145
+Theoretical design effect for clusters, 1 + (Mbar-1)*rho = 2.19
+
+Empirical cluster design effect = 2.30
+Empirical stratified design effect = 0.95
+
+                        avg_n   bias  se_empirical     rmse  coverage  avg_ci_width  design_effect
+SRS                   500.000  2.252       128.482  128.489     0.922       452.191          1.000
+Stratified            500.000  0.765       125.457  125.447     0.923       442.690          0.953
+Cluster (z interval)  498.236 -1.824       194.653  194.642     0.919       710.944          2.295
+Cluster (t interval)  498.236 -1.824       194.653  194.642     0.923       727.551          2.295
